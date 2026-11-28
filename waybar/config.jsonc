@@ -1,0 +1,88 @@
+
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "spacing": 4,
+
+  "modules-left": [
+    "niri/workspaces",
+    "niri/window"
+  ],
+
+  "modules-center": [
+    "clock"
+  ],
+
+  "modules-right": [
+    "tray",
+    "cpu",
+    "memory",
+    "network",
+    "pulseaudio",
+    "battery"
+  ],
+
+  "niri/workspaces": {
+    "format": "{index}",
+    "on-click": "activate",
+    "disable-scroll": true
+  },
+
+  "niri/window": {
+    "format": "{title}",
+    "max-length": 45,
+    "separate-outputs": true
+  },
+
+  "cpu": {
+    "format": "󰍛 {usage}%",
+    "tooltip": true,
+    "interval": 5
+  },
+
+  "memory": {
+    "format": "󰾆 {}%",
+    "interval": 5,
+    "tooltip": true
+  },
+
+  "network": {
+    "format-wifi": "󰤨 {signalStrength}%",
+    "format-ethernet": "󰈀 connected",
+    "format-disconnected": "󰤭 offline",
+    "tooltip": true,
+    "interval": 5
+  },
+
+  "pulseaudio": {
+    "format": "󰕾 {volume}%",
+    "format-muted": "󰖁 muted",
+    "scroll-step": 5,
+    "on-click": "pavucontrol"
+  },
+
+  "battery": {
+    "format": "󰁹 {capacity}%",
+    "format-charging": "󰂄 {capacity}%",
+    "format-full": "󰁹 full",
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "tooltip": true
+  },
+
+  "clock": {
+    "format": "󰥔 {:%H:%M}",
+    "format-alt": "󰃭 {:%d/%m/%Y}",
+    "tooltip-format": "<big>{:%A}</big>\n<tt>{:%d %B %Y}</tt>",
+    "interval": 60
+  },
+
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8
+  }
+}
+
